@@ -2,7 +2,7 @@ test as sa
 asdasd   ss s  s
 asdaaaasda
 nowy wpis
-Ela bez rowera tutaj dodaje inny tekst
+Ela bez rowera tutaj dodaje inny tekst trutaj dopisałem nowy tekst
 nowa gałąź
 po raz drugi
 i pora zatrzeci
