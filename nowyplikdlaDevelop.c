@@ -3,6 +3,7 @@
 int main()
 {
 	printf("Hello world\n");
-	printf("jakiś tekst\n");
+	printf("jakiś tekstaa\n");
+
 	return 0;
 }
