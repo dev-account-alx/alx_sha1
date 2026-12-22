@@ -2,10 +2,11 @@ test as sa
 asdasd   ss s  s
 asdaaaasda
 nowy wpis
-Ela bez rowera tutaj dodaje inny tekst trutaj dopisałem nowy tekst
+Ela bez rowera tutaj dodaje inny tekst trutaj dopisałem nowy tekst ----test----
 nowa gałąź
 po raz drugi
 i pora zatrzeci
 develop 
 dopisane z poziomu github
 sprawdzenie fetch
+dopisane ręcznie 
