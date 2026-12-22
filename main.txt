@@ -7,3 +7,4 @@ nowa gałąź
 po raz drugi
 i pora zatrzeci
 develop 
+dopisane z poziomu github
