@@ -8,5 +8,4 @@ po raz drugi
 i pora zatrzeci
 develop 
 dopisane z poziomu github
-sprawdzenie fetch
-dopisane ręcznie 
+sprawdzenie fetch z poziomu lokalengo
