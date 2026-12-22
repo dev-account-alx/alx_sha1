@@ -8,3 +8,4 @@ po raz drugi
 i pora zatrzeci
 develop 
 dopisane z poziomu github
+sprawdzenie fetch
